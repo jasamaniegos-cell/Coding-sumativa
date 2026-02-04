@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Logros</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f6f6f6;
+  margin: 0;
+  padding: 40px 20px;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 1000px;
+  margin: auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* ===== HEADER ===== */
+.header {
+  width: 320px;
+  height: 60px;
+  border-radius: 40px;
+  background: #f0f0f0;
+  box-shadow: 0 6px 0 #000;
+  margin-bottom: 50px;
+}
+
+/* ===== CONTENT GRID ===== */
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+/* ===== LEFT COLUMN ===== */
+.left img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 3px solid #000;
+  margin-bottom: 24px;
+}
+
+/* TEXT INTEGRATED IN LINE SPACES */
+.text-lines {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.text-lines p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #111;
+  margin: 0;
+  padding-bottom: 6px;
+  border-bottom: 4px solid #000;
+}
+
+/* ===== RIGHT COLUMN ===== */
+.right {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.square {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 3px solid #000;
+}
+
+.vertical {
+  width: 200px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 22px;
+  border: 3px solid #000;
+}
+
+/* ===== BIG IMAGE ===== */
+.big-image {
+  width: 100%;
+  height: 360px;
+  border-radius: 26px;
+  border: 3px solid #000;
+  overflow: hidden;
+  margin-top: 60px;
+}
+
+.big-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+
+  .right {
+    align-items: center;
+  }
+
+  .header {
+    width: 100%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="header"></div>
+
+  <!-- CONTENT -->
+  <div class="content">
+
+    <!-- LEFT -->
+    <div class="left">
+      <img src="kim1.png" alt="Logro 1">
+
+      <div class="text-lines">
+        <p>
+          A lo largo de su trayectoria, Kim Sung 2 ha alcanzado importantes logros que reflejan su dedicación y compromiso constante.
+        </p>
+
+        <p>
+          Cada meta cumplida es el resultado de horas de trabajo, disciplina y una visión clara de crecimiento personal y profesional.
+        </p>
+
+        <p>
+          Sus logros no solo representan resultados visibles, sino también aprendizajes, evolución y superación de desafíos.
+        </p>
+
+        <p>
+          Kim Sung 2 entiende el éxito como un proceso continuo, donde cada paso dado fortalece su experiencia y lo impulsa a seguir avanzando con determinación.
+        </p>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+      <img class="square" src="kim2.png" alt="Logro 2">
+      <img class="vertical" src="publicidad1.png" alt="Publicidad">
+    </div>
+
+  </div>
+
+  <!-- BIG IMAGE -->
+  <div class="big-image">
+    <img src="publicidad2.png" alt="Logro principal">
+  </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Biografía</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f6f6f6;
+  margin: 0;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  background: #fff;
+  padding: 40px;
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+/* TOP BAR */
+.top-bar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 50px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  border: 3px solid #000;
+  border-radius: 12px;
+  background: #eaeaea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.title-btn {
+  flex: 1;
+  height: 50px;
+  border-radius: 30px;
+  background: #f2f2f2;
+  box-shadow: 0 4px 0 #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.small-btn {
+  width: 140px;
+  height: 40px;
+  border-radius: 20px;
+  background: #f2f2f2;
+  border: 2px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* MAIN */
+.main {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 30px;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.vertical-img {
+  width: 100%;
+  height: 320px;
+  border: 3px solid #000;
+  border-radius: 18px;
+  background: #eaeaea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px;
+}
+
+/* TEXT LINES */
+.text-line {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 18px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.text-line::after {
+  content: "";
+  display: block;
+  height: 6px;
+  width: 100%;
+  background: #000;
+  border-radius: 4px;
+  margin-top: 8px;
+}
+
+/* BIG IMAGE */
+.big-img {
+  width: 100%;
+  height: 360px;
+  border: 3px solid #000;
+  border-radius: 22px;
+  background: #eaeaea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin: 60px 0 40px;
+}
+
+/* CENTER TEXT */
+.text-center .text-line {
+  text-align: center;
+}
+
+.text-center .text-line::after {
+  width: 60%;
+  margin: 8px auto 0;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr;
+  gap: 30px;
+  margin-top: 60px;
+}
+
+.card {
+  border: 3px solid #000;
+  border-radius: 18px;
+  padding: 20px;
+  background: #fafafa;
+}
+
+.card-img {
+  width: 100%;
+  height: 140px;
+  border: 2px solid #000;
+  border-radius: 14px;
+  background: #eaeaea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-bottom: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .main { grid-template-columns: 1fr; }
+  .cards { grid-template-columns: 1fr; }
+  .top-bar { flex-wrap: wrap; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- TOP -->
+  <div class="top-bar">
+    <div class="logo">KS</div>
+    <div class="title-btn">Kim Sung 2</div>
+    <div class="small-btn">Biografía</div>
+  </div>
+
+  <!-- MAIN -->
+  <div class="main">
+    <div class="vertical-img">Imagen</div>
+
+    <div>
+      <div class="text-line">
+        Kim Sung 2 es una persona que ha forjado su camino a través del esfuerzo constante, la disciplina y una profunda pasión por lo que hace. Desde una edad temprana, mostró una mentalidad enfocada en el crecimiento personal y en la búsqueda de nuevos aprendizajes.
+      </div>
+
+      <div class="text-line">
+        A lo largo de su vida, ha desarrollado una visión clara sobre la importancia del compromiso, la responsabilidad y la perseverancia, entendiendo que cada experiencia es una oportunidad para mejorar.
+      </div>
+
+      <div class="text-line">
+        Su trayectoria no ha estado exenta de obstáculos, pero ha sabido enfrentarlos con determinación y una actitud resiliente, convirtiendo las dificultades en impulso para seguir avanzando.
+      </div>
+
+      <div class="text-line">
+        Kim Sung 2 se caracteriza por su ética de trabajo y su constante deseo de superación. Cree firmemente en el valor del esfuerzo diario y en la construcción de resultados sólidos a largo plazo.
+      </div>
+
+      <div class="text-line">
+        Para él, el éxito no se mide únicamente por los logros alcanzados, sino por el aprendizaje obtenido en el proceso y el impacto positivo generado en quienes lo rodean.
+      </div>
+    </div>
+
+    <div class="vertical-img">Imagen</div>
+  </div>
+
+  <!-- BIG IMAGE -->
+  <div class="big-img">
+    Imagen destacada
+  </div>
+
+  <!-- CENTER TEXT -->
+  <div class="text-center">
+    <div class="text-line">
+      En su camino, ha trabajado con dedicación en distintos proyectos, siempre buscando ofrecer calidad, innovación y autenticidad.
+    </div>
+
+    <div class="text-line">
+      Su forma de trabajar se basa en la honestidad, la escucha activa y el respeto, valores fundamentales para construir relaciones duraderas.
+    </div>
+
+    <div class="text-line">
+      Hoy, Kim Sung 2 continúa desarrollándose con pasión, con una visión clara de futuro enfocada en la mejora continua y la creación de nuevas oportunidades.
+    </div>
+  </div>
+
+  <!-- CARDS -->
+  <div class="cards">
+
+    <div class="card">
+      <div class="card-img">Imagen</div>
+      <div class="text-line">Constancia</div>
+      <div class="text-line">Disciplina</div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">Imagen</div>
+      <div class="text-line">Responsabilidad</div>
+      <div class="text-line">Compromiso</div>
+      <div class="text-line">Perseverancia</div>
+    </div>
+
+    <div class="card">
+      <div class="card-img">Imagen</div>
+      <div class="text-line">Aprendizaje continuo</div>
+      <div class="text-line">Crecimiento personal</div>
+      <div class="text-line">Impacto positivo</div>
+      <div class="text-line">Visión de futuro</div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
